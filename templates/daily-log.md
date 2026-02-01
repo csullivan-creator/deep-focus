@@ -25,34 +25,35 @@ Examples: Writing, strategic planning, complex problem-solving, learning new ski
 
 ---
 
-### Quick Tasks Bundle
+## Quick Tasks Bundle (~XX min total)
 
-**Estimated total time**: [X] minutes
+*Suggested: After deep work, around 2pm*
 
 <!--
 Bundle quick tasks (<15 min each) by context. This lets you batch similar tasks
-and tackle them during lower-energy periods. Aim to complete these after deep work.
+and tackle them during lower-energy periods. Complete these after deep work.
+See docs/workflows/context-categories.md for category details.
 -->
 
-#### Admin
+### Admin (~XX min)
 <!-- Emails, paperwork, scheduling, forms, applications -->
-- [ ]
-- [ ]
+- [ ] Task description (X min)
+- [ ] Task description (X min)
 
-#### Comms
+### Comms (~XX min)
 <!-- Messages, calls, follow-ups, replies, coordination -->
-- [ ]
-- [ ]
+- [ ] Task description (X min)
+- [ ] Task description (X min)
 
-#### Errands
+### Errands (~XX min)
 <!-- Physical tasks, pickups, deliveries, in-person items -->
-- [ ]
-- [ ]
+- [ ] Task description (X min)
+- [ ] Task description (X min)
 
-#### Other
+### Other (~XX min)
 <!-- Miscellaneous quick tasks that don't fit above -->
-- [ ]
-- [ ]
+- [ ] Task description (X min)
+- [ ] Task description (X min)
 
 ---
 
@@ -79,6 +80,12 @@ Tasks from yesterday that weren't completed. Review each:
 - [ ]
 - [ ]
 - [ ]
+
+### Bundle Completion
+
+**Tasks completed**: X/Y
+**Estimated time**: XX min | **Actual time**: XX min
+**Notes**: [Any observations about estimates vs reality]
 
 ### Not Completed
 
@@ -124,6 +131,6 @@ These observations feed into memory/patterns.md over time.
 ---
 
 <!--
-Template version: 1.0
+Template version: 1.1
 Part of the Deep Focus productivity system
 -->
