@@ -38,7 +38,7 @@ Plans:
 **Plans**: TBD
 
 Plans:
-- [ ] 03-01: Time-based bundling rules (<15 min threshold)
+- [x] 03-01: Time-based bundling rules (<15 min threshold)
 - [ ] 03-02: Context categories and bundle presentation
 
 ### Phase 4: Daily Workflows
@@ -56,5 +56,5 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete | 2026-02-01 |
 | 2. Memory System | 3/3 | Complete | 2026-02-01 |
-| 3. Task Bundling | 0/2 | Not started | - |
+| 3. Task Bundling | 1/2 | In progress | - |
 | 4. Daily Workflows | 0/2 | Not started | - |
