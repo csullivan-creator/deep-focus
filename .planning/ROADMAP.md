@@ -20,7 +20,7 @@ Build a markdown-based productivity system in four phases: establish file struct
 
 Plans:
 - [x] 01-01: Define directory structure and file organization
-- [ ] 01-02: Create core templates (daily log, task list, memory files)
+- [x] 01-02: Create core templates (daily log, task list, memory files)
 
 ### Phase 2: Memory System
 **Goal**: Implement persistent memory across days - history, patterns, context, recurring
@@ -54,7 +54,7 @@ Plans:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 1/2 | In progress | - |
+| 1. Foundation | 2/2 | Complete | 2026-02-01 |
 | 2. Memory System | 0/3 | Not started | - |
 | 3. Task Bundling | 0/2 | Not started | - |
 | 4. Daily Workflows | 0/2 | Not started | - |
